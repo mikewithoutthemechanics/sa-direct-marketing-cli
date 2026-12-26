@@ -3,7 +3,7 @@
 ![Repo size](https://img.shields.io/github/repo-size/mikewithoutthemechanics/sa-direct-marketing-cli)
 ![License](https://img.shields.io/github/license/mikewithoutthemechanics/sa-direct-marketing-cli)
 ![Top language](https://img.shields.io/github/languages/top/mikewithoutthemechanics/sa-direct-marketing-cli)
-##Summary 
+## Summary 
 ## 👋 Hi, I'm Michael
 
 This is one of my projects. Here's what it's about, why it exists, and how you can use it.
